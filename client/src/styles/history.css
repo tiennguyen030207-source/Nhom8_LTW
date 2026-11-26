@@ -1,0 +1,7 @@
+.tabs button{border-radius:20px}
+.tabs .on{background:#6c5ce7;color:#fff;border-color:#6c5ce7}
+.eyebrow{color:#00b894;font-weight:800;letter-spacing:.15em;font-size:.8rem;margin-bottom:8px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
+.stats div{background:#151c33;border:1px solid #2a3558;border-radius:18px;padding:18px 22px}
+.stats small{display:block;color:#9fb0e0;font-size:.95rem}
+.stats b{display:block;color:#fff;font-size:2.4rem;margin-top:6px}

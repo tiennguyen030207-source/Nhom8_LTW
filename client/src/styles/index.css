@@ -1,0 +1,9 @@
+.home{max-width:540px;margin:100px auto 30px;padding:0 16px;text-align:center;animation:pop .4s}
+h1{font-size:2.8rem;margin:.3em 0;color:#fff;text-shadow:0 3px 12px #0004}
+.rec{background:#ffffff30;backdrop-filter:blur(10px);color:#fff;border:1px solid #ffffff55;border-radius:16px;padding:12px;margin:14px 0;font-size:1.05rem}
+.card{background:#fffffff2;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:12px;box-shadow:0 14px 40px #0003}
+.card>button{background:linear-gradient(135deg,#6c5ce7,#a29bfe);color:#fff;border:0;padding:12px}
+#msg{min-height:1.2em;font-weight:600}
+#msg.ok{color:#1a9c4a}
+#msg.bad,#fm{color:#d63031;font-weight:600}
+.card>#go{background:linear-gradient(135deg,#00b894,#55efc4);font-size:1.1rem;padding:14px}

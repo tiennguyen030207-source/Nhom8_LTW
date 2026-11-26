@@ -1,0 +1,29 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;background:linear-gradient(135deg,#667eea 0%,#764ba2 50%,#f093fb 100%) fixed;min-height:100vh;color:#2d3436}
+button,input,select,textarea{font:inherit;padding:10px 16px;border-radius:12px;border:2px solid #e3e6f0;background:#fff;color:inherit;outline:0;transition:.2s}
+input:focus,select:focus,textarea:focus{border-color:#a29bfe;box-shadow:0 0 0 4px #a29bfe33}
+button{cursor:pointer;font-weight:600}
+button:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 6px 14px #0003}
+button:active:not(:disabled){transform:none}
+button:disabled{opacity:.5;cursor:default}
+.hidden{display:none!important}
+#top{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:12px 16px;z-index:5}
+#top>div{display:flex;gap:8px}
+#top button{background:#ffffffd9;backdrop-filter:blur(8px);border:0;box-shadow:0 4px 12px #0002}
+.page{max-width:1000px;margin:80px auto 40px;padding:0 20px;animation:pop .35s}
+.page h2{color:#fff;font-size:2rem;margin:0 0 16px;text-shadow:0 2px 8px #0003}
+.pbox{background:#fffffff2;border-radius:22px;padding:24px;box-shadow:0 12px 40px #0003}
+.row,.qr,.ar,.two,.filt,.tabs{display:flex;gap:8px;align-items:center;margin:8px 0}
+.row span,.qr span{flex:1}
+.filt input,.an{flex:1;min-width:0}
+.item{background:#fff;border-radius:14px;padding:12px 14px;margin:10px 0;text-align:left;box-shadow:0 3px 10px #0001}
+.pbox .item{background:#f6f5ff;box-shadow:none}
+.item pre{white-space:pre-wrap;margin:0 0 6px;font-family:inherit}
+#modal{position:fixed;inset:0;background:#0007;backdrop-filter:blur(4px);z-index:10;display:flex;align-items:center;justify-content:center}
+.box{background:#fff;border-radius:22px;width:min(560px,94vw);max-height:88vh;overflow:auto;padding:24px;position:relative;animation:pop .25s}
+.box h2{margin-top:0}
+.x{position:absolute;top:12px;right:12px;padding:4px 10px}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#2d3436;color:#fff;padding:12px 18px;border-radius:14px;z-index:20;display:flex;gap:12px;align-items:center;box-shadow:0 8px 24px #0004;animation:pop .25s}
+#toast button{padding:2px 8px;background:#ffffff22;color:#fff;border:0}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}

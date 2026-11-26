@@ -1,0 +1,4 @@
+.row{padding:10px 0;border-bottom:1px solid #f0f0f5}
+.row input[type=range]{padding:0;accent-color:#6c5ce7}
+.sw{min-width:70px;border-radius:20px}
+.sw.on{background:#2ecc71;color:#fff;border-color:#2ecc71}
