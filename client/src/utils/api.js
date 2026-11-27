@@ -1,7 +1,8 @@
 const JSON_HEADERS = { 'Content-Type': 'application/json' };
+const API_BASE = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
 
 async function request(url, options = {}) {
-  const res = await fetch(url, { headers: JSON_HEADERS, ...options });
+  const res = await fetch(`${API_BASE}${url}`, { headers: JSON_HEADERS, ...options });
   const data = await res.json();
   if (!res.ok) throw new Error(data.error || 'Lỗi kết nối máy chủ');
   return data;
